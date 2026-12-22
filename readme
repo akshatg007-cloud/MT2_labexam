@@ -1,0 +1,33 @@
+# MT2-LABEXAM: Company Employee Directory
+
+REST API built with Express.js (in-memory array) and MongoDB queries for employee records.
+
+## Run Part A
+```bash
+npm install
+node expressApp.js
+```
+Server: http://localhost:5000
+
+## Endpoints
+| Method | URL | Description | Status |
+|---|---|---|---|
+| GET | / | Welcome page (HTML) | 200 |
+| GET | /contact | Contact details (HTML) | 200 |
+| GET | /employees | All employees | 200 |
+| GET | /employees?department=IT | Filter by department | 200 |
+| GET | /employees/:id | One employee | 200, 404 |
+| POST | /employees | Add employee | 201, 400, 409 |
+| PUT | /employees/:id | Update employee | 200, 400, 404 |
+| DELETE | /employees/:id | Delete employee | 200, 404 |
+
+Unknown routes return 404, invalid JSON returns 400 and other server errors return 500.
+
+## Run Part B
+Start MongoDB, then:
+```bash
+mongosh employees.mongodb.js
+```
+
+## Screenshots
+Stored in the `screenshots/` folder.
